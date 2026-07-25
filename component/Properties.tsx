@@ -108,7 +108,7 @@ export default function Properties() {
                 {/* Content */}
                 <div className="p-6">
                   <div className="flex items-start justify-between mb-2">
-                    <h3 className="font-display text-xl text-stone-100 font-light group-hover:text-[#c9a84c] transition-colors">
+                    <h3 className="font-display text-2xl text-stone-100 font-light group-hover:text-[#c9a84c] transition-colors">
                       {property.title}
                     </h3>
                     <span className="font-display text-lg text-white font-semibold whitespace-nowrap ml-2">

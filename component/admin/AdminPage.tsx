@@ -11,7 +11,7 @@ const STATUS_STYLES: Record<string, string> = {
   'Sold':        'bg-red-950/60    text-red-500    border border-red-900/50',
 }
 
-const TYPE_FILTERS = ['All', 'Villa', 'Penthouse', 'Estate', 'Condo']
+const TYPE_FILTERS = ['All']
 
 export default function AdminPage() {
   const [properties, setProperties] = useState<Property[]>([])
@@ -76,7 +76,7 @@ export default function AdminPage() {
     <div className="flex h-screen bg-[#0e0d0b] text-stone-300 overflow-hidden">
 
       {/* Sidebar */}
-      <aside className="w-52 bg-[#111009] border-r border-[#2a2720] flex flex-col flex-shrink-0">
+      <aside className="w-52 bg-[#111009] border-r border-[#2a2720] flex flex-col shrink-0">
         <div className="px-5 py-5 border-b border-[#2a2720]">
           <p className="font-display text-xl text-[#c9a84c] tracking-wide">Goshen</p>
           <p className="text-[9px] text-stone-600 tracking-[0.3em] uppercase mt-0.5">Admin Portal</p>
@@ -109,7 +109,7 @@ export default function AdminPage() {
       <div className="flex-1 flex flex-col overflow-hidden">
 
         {/* Top bar */}
-        <header className="bg-[#111009] border-b border-[#2a2720] px-6 py-3.5 flex items-center justify-between flex-shrink-0">
+        <header className="bg-[#111009] border-b border-[#2a2720] px-6 py-3.5 flex items-center justify-between shrink-0">
           <h1 className="font-display text-2xl text-stone-100 font-light">
             Property <span className="italic text-[#c9a84c]">Listings</span>
           </h1>
